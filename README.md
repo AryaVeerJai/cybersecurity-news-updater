@@ -1,13 +1,13 @@
 # 🔐 Cybersecurity News
 
-Last updated: Thu Nov 19 19:05:29 UTC 2026
+Last updated: Tue Nov 24 20:45:03 UTC 2026
 
-- phpAfterShell Explained: How Hackers Could Turn a PHP Session Flaw Into Code Execution
-- PHP Fixes 7 Critical Flaws, Including Bugs That Could Allow Remote Code Execution
-- Critical VMware vCenter Flaw (CVSS 9.8) Lets Network Attackers Bypass Authentication
-- Drupal Patches Critical Installer Flaw That Could Give Unauthenticated Attackers Control of Sites
-- Everything Is a Web Application, Including Your Firewall
-- Hackers Breach N-able Cloud Server, Disrupting Email Security Management Across 3 Regions
-- Ruby Releases Fixes for 7 Regex and String Flaws, Warns 5 Have Proof-of-Concept RCE
-- Researcher Demonstrates Database RCE Exploits Affecting PostgreSQL, MySQL and Oracle
-- CISA Warns of 4 Exploited Flaws Linked to Ransomware, Cryptomining, and LLMjacking Attacks
+- Iran-Aligned Volant Manticore Uses IPFS-Based KuboShell Backdoor in Espionage Campaigns
+- VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation
+- Okta Links ShinyHunters-Associated Vishing Group to New INCEPTION Data Leak Site
+- Hackers Found a Way Around GitHub SHA Pinning. This Webinar Explains How to Close the Gap
+- Google Researcher Shows How a Single Bit Change in .NET Files Bypassed Windows Code Integrity
+- 2027 SOC Budget Reset: 5 Priorities to Cut Costs and Reduce Cyber Risk
+- Microsoft Fixes Azure API Management Classic Flaw as Actor Targets Customer Secrets
+- WHMCS SQL Injection Could Expose Customer Data and Admin Password Hashes without Login
+- OpenAI and Cisco Unveil AI-Assisted Linux Security Tool to Block Exploits Before Patching
