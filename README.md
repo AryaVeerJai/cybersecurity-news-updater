@@ -1,13 +1,13 @@
 # 🔐 Cybersecurity News
 
-Last updated: Tue Nov 24 20:45:03 UTC 2026
+Last updated: Thu Nov 26 19:45:06 UTC 2026
 
-- Iran-Aligned Volant Manticore Uses IPFS-Based KuboShell Backdoor in Espionage Campaigns
-- VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation
-- Okta Links ShinyHunters-Associated Vishing Group to New INCEPTION Data Leak Site
-- Hackers Found a Way Around GitHub SHA Pinning. This Webinar Explains How to Close the Gap
-- Google Researcher Shows How a Single Bit Change in .NET Files Bypassed Windows Code Integrity
-- 2027 SOC Budget Reset: 5 Priorities to Cut Costs and Reduce Cyber Risk
-- Microsoft Fixes Azure API Management Classic Flaw as Actor Targets Customer Secrets
-- WHMCS SQL Injection Could Expose Customer Data and Admin Password Hashes without Login
-- OpenAI and Cisco Unveil AI-Assisted Linux Security Tool to Block Exploits Before Patching
+- North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware
+- Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls
+- 1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach
+- Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation
+- Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products
+- 13 Malicious NuGet Packages Turn Fake .NET Job Assessments Into Malware Delivery Traps
+- Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains
+- U.S. Treasury's Financial Crimes Agency Takes Some Systems Offline After Cyber Intrusion
+- Credential Remediation Is Slow When You Don’t Know What Will Break
