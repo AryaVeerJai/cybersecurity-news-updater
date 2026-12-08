@@ -1,13 +1,13 @@
 # 🔐 Cybersecurity News
 
-Last updated: Fri Dec  4 07:12:46 UTC 2026
+Last updated: Tue Dec  8 22:00:11 UTC 2026
 
-- Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign
-- Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets
-- ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories
-- Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password
-- 8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware
-- Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware
-- Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension
-- How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks
-- Patches Take Weeks, Here's What to Do Until Then
+- 531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories
+- Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack
+- Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident
+- 5 AI Attacks of 2026: What to Test on Your Website Now
+- Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw
+- Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec
+- HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack
+- WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved
+- CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts
