@@ -1,13 +1,13 @@
 # 🔐 Cybersecurity News
 
-Last updated: Tue Dec  8 22:00:11 UTC 2026
+Last updated: Fri Dec 11 03:43:58 UTC 2026
 
-- 531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories
-- Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack
-- Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident
-- 5 AI Attacks of 2026: What to Test on Your Website Now
-- Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw
-- Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec
-- HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack
-- WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved
-- CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts
+- Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation
+- Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls
+- ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories
+- Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws
+- Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace
+- Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts
+- The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It
+- Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs
+- Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups
