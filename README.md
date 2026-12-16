@@ -1,13 +1,13 @@
 # 🔐 Cybersecurity News
 
-Last updated: Fri Dec 11 03:43:58 UTC 2026
+Last updated: Wed Dec 16 04:49:27 UTC 2026
 
-- Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation
-- Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls
-- ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories
-- Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws
-- Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace
-- Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts
-- The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It
-- Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs
-- Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups
+- Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs
+- Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC
+- Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses
+- 2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027
+- Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack
+- Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands
+- Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers
+- 19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes
+- Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication
