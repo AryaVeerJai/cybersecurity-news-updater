@@ -1,13 +1,13 @@
 # 🔐 Cybersecurity News
 
-Last updated: Thu Dec 17 16:48:12 UTC 2026
+Last updated: Tue Dec 22 17:38:23 UTC 2026
 
-- PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module
-- AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment
-- AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical
-- Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests
-- Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers
-- When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027
-- Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations
-- To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17
-- Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs
+- Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials
+- Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities
+- Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym
+- OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access
+- U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies
+- Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks
+- Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign
+- ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants
+- Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365
