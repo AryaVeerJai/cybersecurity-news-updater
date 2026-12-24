@@ -1,13 +1,13 @@
 # 🔐 Cybersecurity News
 
-Last updated: Tue Dec 22 17:38:23 UTC 2026
+Last updated: Thu Dec 24 17:24:04 UTC 2026
 
-- Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials
-- Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities
-- Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym
-- OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access
-- U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies
-- Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks
-- Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign
-- ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants
-- Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365
+- PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers
+- Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals
+- ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories
+- Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure
+- Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw
+- Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server
+- Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files
+- Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner
+- New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords
